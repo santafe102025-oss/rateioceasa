@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Rateio Ceasa</title>
+</head>
+<body>
+    <h1>Olá, {{ user.nome }}!</h1>
+    <p>Bem-vindo ao painel da sua empresa.</p>
+
+    <ul>
+        <li><strong>CNPJ:</strong> {{ user.cnpj }}</li>
+        <li><strong>Box:</strong> {{ user.box }}</li>
+        <li><strong>E-mail:</strong> {{ user.email }}</li>
+    </ul>
+
+    <a href="{{ url_for('logout') }}">Sair</a>
+</body>
+</html>

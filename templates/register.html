@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro - Rateio Ceasa</title>
+</head>
+<body>
+    <h1>Cadastro de Empresa</h1>
+
+    <form method="POST">
+        <label>CNPJ:</label><br>
+        <input type="text" name="cnpj" required><br><br>
+
+        <label>Nome da Empresa:</label><br>
+        <input type="text" name="nome" required><br><br>
+
+        <label>Número do Box:</label><br>
+        <input type="text" name="box" required><br><br>
+
+        <label>E-mail:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Senha:</label><br>
+        <input type="password" name="senha" required><br><br>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <p>Já tem conta? <a href="{{ url_for('login') }}">Fazer login</a></p>
+</body>
+</html>
